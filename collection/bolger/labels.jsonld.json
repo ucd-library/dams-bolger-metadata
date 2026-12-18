@@ -20,9 +20,5 @@
   {
     "@id": "http://id.worldcat.org/fast/00866361",
     "http://schema.org/name": "Coffee industry"
-  },
-  {
-    "@id": "http://id.worldcat.org/fast/01212358",
-    "http://schema.org/name": "Rwanda"
   }
 ]
