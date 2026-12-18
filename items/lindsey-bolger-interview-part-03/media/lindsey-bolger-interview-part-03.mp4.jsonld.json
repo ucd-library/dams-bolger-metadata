@@ -17,7 +17,7 @@
   "schema:name": "Interview with Lindsey Bolger, Part 3",
   "ebucore:filename": "lindsey-bolger-interview-part-03.mp4",
   "ebucore:hasMimeType": "video/mp4",
-  "schema:position": "3",
+  "schema:position": "1",
   "schema:caption": {
     "@id": "@base:../../captions/lindsey-bolger-interview-part-03.vtt"
   }

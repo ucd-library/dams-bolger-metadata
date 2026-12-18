@@ -10,15 +10,11 @@
   },
   "@id": "",
   "@type": [
-    "schema:VideoObject",
     "schema:MediaObject",
     "schema:CreativeWork"
   ],
-  "schema:name": "Interview with Lindsey Bolger, Part 2",
-  "ebucore:filename": "lindsey-bolger-interview-part-02.mp4",
-  "ebucore:hasMimeType": "video/mp4",
-  "schema:position": "2",
-  "schema:caption": {
-    "@id": "@base:../../captions/lindsey-bolger-interview-part-02.vtt"
-  }
+  "schema:name": "Part 2 transcript (English)",
+  "ebucore:filename": "lindsey-bolger-transcript.txt",
+  "ebucore:hasMimeType": "text/plain",
+  "schema:inLanguage": "en"
 }
