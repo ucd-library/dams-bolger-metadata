@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Collection"
+  ],
+  "schema:name": "Interview with Lindsey Bolger",
+  "schema:description": "Lindsey Bolger has dedicated her innovative career to building sustainable pathways that bring high-quality specialty coffee to market while simultaneously improving the lives of coffee professionals in rural communities.\n\nBolger’s career in coffee started at Batdorf and Bronson Coffee Roasters in 1987, where she rose to VP of Coffee. Following her time with the Olympia-based company, Bolger joined Green Mountain Coffee as VP of Coffee Sourcing and Excellence, where she led efforts to reinvigorate Rwanda’s coffee trade following the genocide. With Root Capital’s seed funding, Bolger developed pathways for younger Rwandans to become coffee experts and build Rwanda’s stature as a recognized source of premium specialty coffee. Bolger also facilitated a partnership with Jane Goodall in 2006 to source Tanzanian Gombe Reserve Coffee for Green Mountain. Bolger has also served as SVP and Managing Director of Keurig Trading, as well as Chief Coffee Officer for Cambio Roasters.\n\nBolger earned her B.A. from Evergreen State College. She is a Certified Q Grader through the Specialty Coffee Association of America (SCAA) and has advocated for coffee producers and their families in rural communities through her board service for Root Capital, Food 4 Farmers, World Coffee Research, and other organizations. She is also an advisor for Gap Year Coffee. Bolger is the recipient of CQI’s Leadership Medal of Merit, the highest achievement awarded by the institute.",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:inLanguage": "en",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1047055"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866301"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866361"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/01212358"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/lindsey-bolger-hero.png"
+  },
+  "ucdlib:hasLabel": {
+    "@id": "@base:/labels"
+  },
+  "schema:identifier": [
+    "O-043",
+    "ark:/87293/d39s1kw7m"
+  ],
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  }
+}
